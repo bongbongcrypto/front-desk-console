@@ -1,0 +1,18 @@
+# Secrets: never committed
+.env*
+wallet.json
+*.key
+*.pem
+id_rsa*
+*.mnemonic
+
+# Local notes, kept out of the public repo
+CLAUDE.md
+PROGRESS.md
+AGENTS.md
+.agents/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
